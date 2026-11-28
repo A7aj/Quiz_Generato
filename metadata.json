@@ -1,0 +1,10 @@
+{
+  "name": "2027_1 صانع الاختبارات (Quiz Generator)",
+  "description": "An application that generates quizzes from uploaded textbook documents and presentations (PDF/Word/PowerPoint). Users can specify page ranges and question types, take the generated quiz with diagram images support, and see their results with feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
